@@ -1,0 +1,16 @@
+# Python environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Local dataset downloads and newly generated model artifacts
+Data/
+*.keras
+*.h5
+*.hdf5
+*.ckpt
